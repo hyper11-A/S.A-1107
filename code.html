@@ -1,0 +1,1248 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>@saipil1107 — Official YouTube Channel Hub</title>
+  <meta name="description" content="Website resmi channel YouTube @saipil1107. Nonton episode Upin & Ipin, Preset Alight Motion di bawah 5MB, Anime Edit, dan konten Free Fire seru!" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0d14;
+      --bg-soft: #131724;
+      --card: rgba(25, 30, 46, 0.72);
+      --border: rgba(255, 255, 255, 0.09);
+      --text: #f3f5fa;
+      --muted: #9aa4bd;
+      --accent: #ff2e4c;
+      --accent-hover: #ff4762;
+      --accent-glow: rgba(255, 46, 76, 0.35);
+      --secondary: #7c5cff;
+      --gold: #ffb800;
+      --radius: 18px;
+      --container: 1180px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+      background:
+        radial-gradient(circle at 15% 10%, rgba(255, 46, 76, 0.14), transparent 35%),
+        radial-gradient(circle at 85% 20%, rgba(124, 92, 255, 0.16), transparent 38%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      background: rgba(11, 13, 20, 0.78);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 74px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      font-size: 1.2rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--accent), var(--secondary));
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 1.1rem;
+      box-shadow: 0 6px 20px var(--accent-glow);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      color: var(--muted);
+      font-weight: 500;
+      font-size: 0.96rem;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+      font-family: inherit;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), #e01e3c);
+      color: #fff;
+      box-shadow: 0 8px 24px var(--accent-glow);
+    }
+
+    .btn-primary:hover {
+      background: linear-gradient(135deg, var(--accent-hover), var(--accent));
+    }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: var(--border);
+      color: var(--text);
+    }
+
+    .btn-ghost:hover {
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      color: var(--text);
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 72px 0 56px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(255, 46, 76, 0.12);
+      border: 1px solid rgba(255, 46, 76, 0.3);
+      color: #ff7b8e;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .pill-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 10px var(--accent);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 4.4vw, 3.5rem);
+      line-height: 1.12;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 18px;
+    }
+
+    .gradient-text {
+      background: linear-gradient(90deg, #fff 0%, #ff7b8e 50%, #a58eff 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 1.08rem;
+      max-width: 580px;
+      margin-bottom: 28px;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 36px;
+    }
+
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      max-width: 520px;
+    }
+
+    .stat-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 16px;
+    }
+
+    .stat-box strong {
+      display: block;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .stat-box span {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    /* Hero Showcase Card */
+    .hero-card {
+      background: linear-gradient(160deg, rgba(30, 36, 56, 0.9), rgba(16, 19, 31, 0.95));
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      padding: 24px;
+      position: relative;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    .channel-banner {
+      height: 150px;
+      border-radius: 18px;
+      background:
+        linear-gradient(120deg, rgba(255, 46, 76, 0.85), rgba(124, 92, 255, 0.85)),
+        radial-gradient(circle at top right, #ffb800, transparent);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 18px;
+      position: relative;
+      overflow: hidden;
+      margin-bottom: 18px;
+    }
+
+    .channel-banner::after {
+      content: "PLAY • EDIT • ANIME • GAMING";
+      position: absolute;
+      top: 14px;
+      right: 16px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      background: rgba(0, 0, 0, 0.3);
+      padding: 5px 10px;
+      border-radius: 999px;
+    }
+
+    .channel-profile {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .channel-dp {
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      background: #0b0d14;
+      border: 3px solid #fff;
+      display: grid;
+      place-items: center;
+      font-size: 1.5rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .channel-meta h2 {
+      font-size: 1.25rem;
+      font-weight: 700;
+    }
+
+    .channel-meta p {
+      font-size: 0.88rem;
+      color: rgba(255, 255, 255, 0.85);
+      margin: 0;
+    }
+
+    .topic-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .topic-pill {
+      font-size: 0.82rem;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+      color: #dce2f2;
+    }
+
+    .mini-links {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .mini-link {
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: background 0.2s;
+    }
+
+    .mini-link:hover {
+      background: rgba(255, 255, 255, 0.09);
+    }
+
+    /* Section Header */
+    section {
+      padding: 56px 0;
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      max-width: 560px;
+    }
+
+    /* Filter & Search Bar */
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tab-btn {
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn.active,
+    .tab-btn:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .search-box {
+      position: relative;
+      min-width: 250px;
+      flex: 0 1 300px;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 10px 16px 10px 40px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-soft);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.92rem;
+      outline: none;
+    }
+
+    .search-box input:focus {
+      border-color: var(--accent);
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--muted);
+      pointer-events: none;
+    }
+
+    /* Video Grid */
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .video-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .video-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(255, 46, 76, 0.45);
+    }
+
+    .thumb {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 14px;
+      background-size: cover;
+      background-position: center;
+      overflow: hidden;
+    }
+
+    .thumb.cat-animasi {
+      background: linear-gradient(135deg, #ff7a18, #af002d 85%);
+    }
+
+    .thumb.cat-preset {
+      background: linear-gradient(135deg, #00c6ff, #0072ff 85%);
+    }
+
+    .thumb.cat-anime {
+      background: linear-gradient(135deg, #8e2de2, #4a00e0 85%);
+    }
+
+    .thumb.cat-gaming {
+      background: linear-gradient(135deg, #f7971e, #ffd200 85%);
+      color: #111;
+    }
+
+    .thumb-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(11, 13, 20, 0.85), rgba(11, 13, 20, 0.15));
+      pointer-events: none;
+    }
+
+    .thumb-top,
+    .thumb-bottom {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .badge-cat {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: rgba(11, 13, 20, 0.72);
+      color: #fff;
+      backdrop-filter: blur(6px);
+    }
+
+    .badge-views {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: #fff;
+      background: rgba(0, 0, 0, 0.55);
+      padding: 4px 9px;
+      border-radius: 8px;
+    }
+
+    .play-circle {
+      position: absolute;
+      inset: 0;
+      margin: auto;
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: rgba(255, 46, 76, 0.92);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      z-index: 2;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.45);
+      transition: transform 0.2s ease;
+    }
+
+    .video-card:hover .play-circle {
+      transform: scale(1.1);
+    }
+
+    .video-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .video-body h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      line-height: 1.35;
+      margin-bottom: 8px;
+    }
+
+    .video-body p {
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-bottom: 16px;
+      flex: 1;
+    }
+
+    .video-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .video-tag {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .watch-btn {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #ff7b8e;
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .watch-btn:hover {
+      text-decoration: underline;
+    }
+
+    /* Categories Showcase */
+    .niche-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .niche-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+
+    .niche-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      font-size: 1.4rem;
+      margin-bottom: 14px;
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .niche-card h3 {
+      font-size: 1.08rem;
+      margin-bottom: 6px;
+    }
+
+    .niche-card p {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* Request / Community Box */
+    .community-box {
+      background: linear-gradient(135deg, rgba(255, 46, 76, 0.12), rgba(124, 92, 255, 0.14));
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 36px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .request-form {
+      display: grid;
+      gap: 12px;
+    }
+
+    .request-form input,
+    .request-form select,
+    .request-form textarea {
+      width: 100%;
+      padding: 12px 15px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: rgba(11, 13, 20, 0.8);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.94rem;
+      outline: none;
+    }
+
+    .request-form input:focus,
+    .request-form select:focus,
+    .request-form textarea:focus {
+      border-color: var(--accent);
+    }
+
+    .form-status {
+      font-size: 0.9rem;
+      color: #6ef3a5;
+      display: none;
+    }
+
+    /* Modal Player */
+    .modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.82);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 200;
+    }
+
+    .modal.open {
+      display: flex;
+    }
+
+    .modal-content {
+      width: 100%;
+      max-width: 820px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      overflow: hidden;
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .modal-close {
+      background: rgba(255, 255, 255, 0.08);
+      border: none;
+      color: #fff;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+
+    .modal-body {
+      padding: 20px;
+    }
+
+    .iframe-wrap {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #000;
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .iframe-wrap iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .footer-links a:hover {
+      color: var(--text);
+    }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .hero-grid,
+      .community-box {
+        grid-template-columns: 1fr;
+      }
+      .video-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .niche-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 680px) {
+      .nav-links,
+      .nav-actions .btn-ghost {
+        display: none;
+      }
+      .menu-toggle {
+        display: grid;
+        place-items: center;
+      }
+      .nav-links.mobile-open {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 74px;
+        left: 0;
+        right: 0;
+        background: #0f1320;
+        padding: 20px;
+        border-bottom: 1px solid var(--border);
+      }
+      .video-grid,
+      .niche-grid,
+      .stats-row {
+        grid-template-columns: 1fr;
+      }
+      .community-box {
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#beranda" class="brand">
+        <span class="brand-avatar">S</span>
+        <span>@saipil1107</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#beranda">Beranda</a>
+        <a href="#video">Video</a>
+        <a href="#kategori">Kategori</a>
+        <a href="#request">Request Konten</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://youtube.com/@saipil1107?si=PXumxdJ4z5x398RJ" target="_blank" rel="noopener" class="btn btn-ghost">Buka Channel</a>
+        <a href="https://www.youtube.com/@saipil1107?sub_confirmation=1" target="_blank" rel="noopener" class="btn btn-primary">Subscribe</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero" id="beranda">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill">
+            <span class="pill-dot"></span>
+            Official Creator Hub • YouTube @saipil1107
+          </div>
+          <h1>
+            Tempat Seru <span class="gradient-text">Animasi, Preset AM, Anime &amp; Free Fire</span>
+          </h1>
+          <p>
+            Selamat datang di portal resmi channel YouTube <strong>@saipil1107</strong>! Temukan episode lengkap Upin &amp; Ipin, preset Alight Motion di bawah 5MB, edit anime keren, dan keseruan konten Free Fire dalam satu tempat.
+          </p>
+          <div class="hero-cta">
+            <a href="https://www.youtube.com/@saipil1107?sub_confirmation=1" target="_blank" rel="noopener" class="btn btn-primary">
+              ▶ Subscribe Sekarang
+            </a>
+            <a href="#video" class="btn btn-ghost">
+              Jelajahi Video
+            </a>
+          </div>
+
+          <div class="stats-row">
+            <div class="stat-box">
+              <strong>870K+</strong>
+              <span>Views Video Populer</span>
+            </div>
+            <div class="stat-box">
+              <strong>660K+</strong>
+              <span>Views Shorts Hits</span>
+            </div>
+            <div class="stat-box">
+              <strong>4 Genre</strong>
+              <span>Animasi, AM, Anime, FF</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <div class="channel-banner">
+            <div class="channel-profile">
+              <div class="channel-dp">S</div>
+              <div class="channel-meta">
+                <h2>@saipil1107</h2>
+                <p>youtube.com/@saipil1107</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="topic-pills">
+            <span class="topic-pill">🎬 Upin &amp; Ipin Full Episode</span>
+            <span class="topic-pill">⚡ Preset Alight Motion</span>
+            <span class="topic-pill">🔥 Naruto &amp; Itachi Edit</span>
+            <span class="topic-pill">🎮 Free Fire Jedag-Jedug</span>
+          </div>
+
+          <div class="mini-links">
+            <a href="https://www.youtube.com/@saipil1107/videos" target="_blank" rel="noopener" class="mini-link">
+              <span>📺 Semua Video</span>
+              <span>↗</span>
+            </a>
+            <a href="https://www.youtube.com/@saipil1107/shorts" target="_blank" rel="noopener" class="mini-link">
+              <span>⚡ Shorts Terbaru</span>
+              <span>↗</span>
+            </a>
+            <a href="https://www.youtube.com/@saipil1107/playlists" target="_blank" rel="noopener" class="mini-link">
+              <span>📂 Playlist</span>
+              <span>↗</span>
+            </a>
+            <a href="https://www.youtube.com/@saipil1107/community" target="_blank" rel="noopener" class="mini-link">
+              <span>💬 Komunitas</span>
+              <span>↗</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Video Library Section -->
+    <section id="video">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Koleksi Konten Pilihan</h2>
+            <p>Pilih kategori atau cari judul video favoritmu dari channel @saipil1107.</p>
+          </div>
+          <a href="https://www.youtube.com/@saipil1107/videos" target="_blank" rel="noopener" class="btn btn-ghost">
+            Lihat Semua di YouTube ↗
+          </a>
+        </div>
+
+        <div class="controls">
+          <div class="tabs" id="filterTabs">
+            <button class="tab-btn active" data-filter="all">Semua</button>
+            <button class="tab-btn" data-filter="animasi">Animasi</button>
+            <button class="tab-btn" data-filter="preset">Preset &amp; JJ</button>
+            <button class="tab-btn" data-filter="anime">Anime Edit</button>
+            <button class="tab-btn" data-filter="gaming">Free Fire</button>
+          </div>
+
+          <div class="search-box">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="searchInput" placeholder="Cari video, preset, atau episode..." />
+          </div>
+        </div>
+
+        <div class="video-grid" id="videoGrid">
+          <!-- Kartu video di-render otomatis oleh JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Niche Categories Section -->
+    <section id="kategori">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Apa yang Ada di @saipil1107?</h2>
+            <p>Empat pilar hiburan utama yang rutin hadir untuk menemani waktu santaimu.</p>
+          </div>
+        </div>
+
+        <div class="niche-grid">
+          <div class="niche-card">
+            <div class="niche-icon">🎬</div>
+            <h3>Animasi &amp; Kartun</h3>
+            <p>Tonton ulang keseruan episode lengkap Upin &amp; Ipin Kampung Durian Runtuh dengan kualitas jernih.</p>
+          </div>
+          <div class="niche-card">
+            <div class="niche-icon">⚡</div>
+            <h3>Preset Alight Motion</h3>
+            <p>Preset ringan di bawah 5MB untuk video Jedag-Jedug dan transisi kece siap pakai.</p>
+          </div>
+          <div class="niche-card">
+            <div class="niche-icon">🍥</div>
+            <h3>Anime AMV &amp; Edit</h3>
+            <p>Montagem dan edit karakter ikonik seperti Uzumaki Naruto &amp; Itachi Uchiha.</p>
+          </div>
+          <div class="niche-card">
+            <div class="niche-icon">🎮</div>
+            <h3>Free Fire Vibes</h3>
+            <p>Klip seru, Vector Free Fire, mode sad, hingga jedag-jedug EPEP buat para Survivors.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Request Content Section -->
+    <section id="request">
+      <div class="container">
+        <div class="community-box">
+          <div>
+            <div class="pill">
+              <span class="pill-dot"></span>
+              Suara Penonton
+            </div>
+            <h2 style="font-size: clamp(1.6rem, 3vw, 2.2rem); margin-bottom: 12px;">
+              Mau Request Episode, Preset, atau Edit Karakter?
+            </h2>
+            <p style="color: var(--muted); margin-bottom: 20px;">
+              Tulis ide video yang paling ingin kamu lihat di upload berikutnya. Jangan lupa Like, Comment, dan Subscribe supaya rezekinya dilimpahkan dan nggak ketinggalan upload terbaru!
+            </p>
+            <a href="https://www.youtube.com/@saipil1107?sub_confirmation=1" target="_blank" rel="noopener" class="btn btn-primary">
+              Gabung Komunitas YouTube ↗
+            </a>
+          </div>
+
+          <form class="request-form" id="requestForm">
+            <input type="text" id="reqName" placeholder="Nama / Username YouTube kamu" required />
+            <select id="reqCategory" required>
+              <option value="">Pilih Kategori Request...</option>
+              <option value="Animasi Upin & Ipin">Animasi Upin &amp; Ipin</option>
+              <option value="Preset Alight Motion">Preset Alight Motion (&lt; 5MB)</option>
+              <option value="Anime Edit">Anime Edit (Naruto / Lainnya)</option>
+              <option value="Free Fire">Konten Free Fire</option>
+            </select>
+            <textarea id="reqMessage" rows="3" placeholder="Contoh: Buatin preset lagu DJ terbaru atau upload episode Upin Ipin..." required></textarea>
+            <button type="submit" class="btn btn-primary">Kirim Request</button>
+            <p class="form-status" id="formStatus">✅ Request tersimpan! Kamu juga bisa langsung kirim komentar di channel @saipil1107.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>@saipil1107</strong> • Official YouTube Channel Website
+      </div>
+      <div class="footer-links">
+        <a href="https://youtube.com/@saipil1107?si=PXumxdJ4z5x398RJ" target="_blank" rel="noopener">YouTube Home</a>
+        <a href="https://www.youtube.com/@saipil1107/videos" target="_blank" rel="noopener">Videos</a>
+        <a href="https://www.youtube.com/@saipil1107/shorts" target="_blank" rel="noopener">Shorts</a>
+        <a href="#beranda">Kembali ke Atas ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Video Modal -->
+  <div class="modal" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-content">
+      <div class="modal-header">
+        <strong id="modalTitle">Putar Video</strong>
+        <button class="modal-close" id="modalClose" aria-label="Tutup">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="iframe-wrap">
+          <iframe id="modalIframe" src="" allowfullscreen allow="autoplay; encrypted-media"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * KONFIGURASI VIDEO CHANNEL @saipil1107
+     * Tips: Isi properti `youtubeId` dengan ID video YouTube (11 karakter setelah `v=` atau `/shorts/`)
+     * agar thumbnail asli YouTube & pemutar video langsung muncul di website!
+     * Jika `youtubeId` masih kosong (""), tombol akan langsung membuka pencarian video di channel Anda.
+     */
+    const CHANNEL_HANDLE = "@saipil1107";
+    const VIDEOS = [
+      {
+        title: "Upin & Ipin - Ikan Bakar (Full Episode)",
+        category: "animasi",
+        categoryLabel: "Animasi",
+        views: "870K+ views",
+        description: "Serunya petualangan Upin, Ipin, dan teman-teman saat belajar memasak ikan bakar tradisional bersama Tok Dalang.",
+        tag: "#UpinIpinFullEpisode",
+        youtubeId: "" // Contoh isi: "dQw4w9WgXcQ"
+      },
+      {
+        title: "Preset Dibawah 5mb || Dj Nofin Asia Geleng-Geleng #shorts",
+        category: "preset",
+        categoryLabel: "Preset AM",
+        views: "660K+ views",
+        description: "Preset Alight Motion ringan di bawah 5MB dengan beat DJ Nofin Asia Geleng-Geleng siap pakai.",
+        tag: "#alightmotion #shorts",
+        youtubeId: ""
+      },
+      {
+        title: "Upin & Ipin - Badut Ulang Tahun Ehsan (Full Episode)",
+        category: "animasi",
+        categoryLabel: "Animasi",
+        views: "38K+ views",
+        description: "Kejutan spesial 4 badut rahasia dari Kampung Durian Runtuh di hari ulang tahun Ehsan!",
+        tag: "#KartunAnak",
+        youtubeId: ""
+      },
+      {
+        title: "Itachi Uchiha — #MontagemAlquimia Edit",
+        category: "anime",
+        categoryLabel: "Anime Edit",
+        views: "Shorts Edit",
+        description: "Edit keren Itachi Uchiha dari Naruto Shippuden dengan efek transisi Montagem Alquimia.",
+        tag: "#itachiuchiha #narutoshippuden",
+        youtubeId: ""
+      },
+      {
+        title: "Montagem Alquimia Uzumaki Naruto",
+        category: "anime",
+        categoryLabel: "Anime Edit",
+        views: "Shorts Edit",
+        description: "Kumpulan klip badass Uzumaki Naruto dengan sinkronisasi musik bertempo cepat.",
+        tag: "#uzumakinaruto",
+        youtubeId: ""
+      },
+      {
+        title: "Jedag-Jedug EPEP & Vector Free Fire",
+        category: "gaming",
+        categoryLabel: "Free Fire",
+        views: "Gaming Highlight",
+        description: "Kompilasi video Free Fire mulai dari Jedag-Jedug EPEP, Amay Mode Sad, hingga gameplay Vector.",
+        tag: "#freefire",
+        youtubeId: ""
+      }
+    ];
+
+    const videoGrid = document.getElementById("videoGrid");
+    const filterTabs = document.getElementById("filterTabs");
+    const searchInput = document.getElementById("searchInput");
+    const modal = document.getElementById("videoModal");
+    const modalTitle = document.getElementById("modalTitle");
+    const modalIframe = document.getElementById("modalIframe");
+    const modalClose = document.getElementById("modalClose");
+
+    let activeFilter = "all";
+    let searchQuery = "";
+
+    function renderVideos() {
+      const filtered = VIDEOS.filter((v) => {
+        const matchCat = activeFilter === "all" || v.category === activeFilter;
+        const text = (v.title + " " + v.description + " " + v.tag).toLowerCase();
+        const matchSearch = text.includes(searchQuery.toLowerCase().trim());
+        return matchCat && matchSearch;
+      });
+
+      if (filtered.length === 0) {
+        videoGrid.innerHTML = `
+          <div style="grid-column: 1 / -1; text-align: center; padding: 40px; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);">
+            <p style="color: var(--muted);">Video tidak ditemukan. Coba kata kunci lain atau buka langsung channel YouTube @saipil1107.</p>
+          </div>
+        `;
+        return;
+      }
+
+      videoGrid.innerHTML = filtered
+        .map((v, idx) => {
+          const thumbStyle = v.youtubeId
+            ? `style="background-image: url('https://i.ytimg.com/vi/${v.youtubeId}/hqdefault.jpg');"`
+            : "";
+          return `
+            <article class="video-card">
+              <div class="thumb cat-${v.category}" ${thumbStyle}>
+                <div class="thumb-overlay"></div>
+                <div class="thumb-top">
+                  <span class="badge-cat">${v.categoryLabel}</span>
+                  <span class="badge-views">${v.views}</span>
+                </div>
+                <div class="play-circle" aria-hidden="true">▶</div>
+                <div class="thumb-bottom"></div>
+              </div>
+              <div class="video-body">
+                <h3>${v.title}</h3>
+                <p>${v.description}</p>
+                <div class="video-footer">
+                  <span class="video-tag">${v.tag}</span>
+                  <button class="watch-btn" onclick="openVideo('${v.youtubeId}', '${v.title.replace(/'/g, "\\'")}')">
+                    Tonton Sekarang →
+                  </button>
+                </div>
+              </div>
+            </article>
+          `;
+        })
+        .join("");
+    }
+
+    function openVideo(youtubeId, title) {
+      if (youtubeId) {
+        modalTitle.textContent = title;
+        modalIframe.src = `https://www.youtube.com/embed/${youtubeId}?autoplay=1`;
+        modal.classList.add("open");
+      } else {
+        const query = encodeURIComponent(title);
+        window.open(`https://www.youtube.com/${CHANNEL_HANDLE}/search?query=${query}`, "_blank", "noopener");
+      }
+    }
+
+    modalClose.addEventListener("click", () => {
+      modal.classList.remove("open");
+      modalIframe.src = "";
+    });
+
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) {
+        modal.classList.remove("open");
+        modalIframe.src = "";
+      }
+    });
+
+    filterTabs.addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab-btn");
+      if (!btn) return;
+      document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      activeFilter = btn.dataset.filter;
+      renderVideos();
+    });
+
+    searchInput.addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      renderVideos();
+    });
+
+    // Mobile Menu
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("mobile-open");
+    });
+
+    // Request Form
+    const requestForm = document.getElementById("requestForm");
+    const formStatus = document.getElementById("formStatus");
+    requestForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      formStatus.style.display = "block";
+      requestForm.reset();
+    });
+
+    renderVideos();
+  </script>
+</body>
+</html>
